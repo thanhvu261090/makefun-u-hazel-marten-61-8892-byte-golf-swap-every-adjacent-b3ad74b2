@@ -4,4 +4,4 @@
 
 # Swap adjacent pairs
 
-Swaps every adjacent pair of characters on each line.
+Swaps each adjacent pair of characters on every line.
